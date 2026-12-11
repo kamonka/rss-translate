@@ -37,3 +37,4 @@ next find the translated link in [https://talengu.github.io/rss-translate/](http
  - source024 [https://rssweball.top/feed/1235f467-f6ff-438a-a953-92ae99137eda.xml](https://rssweball.top/feed/1235f467-f6ff-438a-a953-92ae99137eda.xml) -> [toro_rss.xml](rss/toro_rss.xml)
  - source025 [https://rsseverything.com/feed/3127.xml](https://rsseverything.com/feed/3127.xml) -> [torotv_rss.xml](rss/torotv_rss.xml)
  - source026 [https://feeds.feedburner.com/TheParisReviewBlog](https://feeds.feedburner.com/TheParisReviewBlog) -> [parisreview_rss.xml](rss/parisreview_rss.xml)
+ - source027 [https://harpers.org/feed](https://harpers.org/feed) -> [harpers_rss.xml](rss/harpers_rss.xml)
