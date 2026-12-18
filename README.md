@@ -38,3 +38,4 @@ next find the translated link in [https://talengu.github.io/rss-translate/](http
  - source025 [https://rsseverything.com/feed/3127.xml](https://rsseverything.com/feed/3127.xml) -> [torotv_rss.xml](rss/torotv_rss.xml)
  - source026 [https://feeds.feedburner.com/TheParisReviewBlog](https://feeds.feedburner.com/TheParisReviewBlog) -> [parisreview_rss.xml](rss/parisreview_rss.xml)
  - source027 [https://harpers.org/feed](https://harpers.org/feed) -> [harpers_rss.xml](rss/harpers_rss.xml)
+ - source028 [https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en](https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en) -> [GNews_rss.xml](rss/GNews_rss.xml)
